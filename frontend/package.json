@@ -74,5 +74,5 @@
     "tailwindcss": "4.3.3",
     "unocss": "66.12.0"
   },
-  "packageManager": "yarn@4.18.1"
+  "packageManager": "yarn@4.19.0"
 }
