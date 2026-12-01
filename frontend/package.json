@@ -18,7 +18,7 @@
   "devDependencies": {
     "@headlessui/vue": "1.7.23",
     "@nuxt/content": "3.16.2",
-    "@nuxt/devtools": "4.1.0",
+    "@nuxt/devtools": "4.2.0",
     "@nuxt/eslint": "1.17.0",
     "@nuxt/eslint-config": "1.17.0",
     "@nuxt/icon": "2.6.2",
@@ -73,6 +73,11 @@
     "tailwind-scrollbar": "4.0.2",
     "tailwindcss": "4.3.5",
     "unocss": "66.12.0"
+  },
+  "dependenciesMeta": {
+    "better-sqlite3": {
+      "built": false
+    }
   },
   "packageManager": "yarn@4.19.0"
 }

@@ -11,6 +11,10 @@ services:
     ports:
       - "${FRONTEND_PORT}:${FRONTEND_PORT}"
       - "24678:24678"
+      # Nuxt DevTools WebSocket.
+      - "9777:9777"
+    environment:
+      - DEVTOOLS_HOST=0.0.0.0
     healthcheck:
       test:
         ["CMD-SHELL", "curl -f http://localhost:${FRONTEND_PORT}/ || exit 1"]
