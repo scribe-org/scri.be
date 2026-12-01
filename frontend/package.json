@@ -23,7 +23,7 @@
     "@nuxt/eslint-config": "1.17.0",
     "@nuxt/icon": "2.6.2",
     "@nuxt/test-utils": "4.3.4",
-    "@nuxtjs/color-mode": "4.0.1",
+    "@nuxtjs/color-mode": "4.1.0",
     "@nuxtjs/device": "4.0.0",
     "@nuxtjs/i18n": "10.6.0",
     "@pinia/nuxt": "1.0.3",
