@@ -17,8 +17,7 @@
   },
   "devDependencies": {
     "@headlessui/vue": "1.7.23",
-    "@nuxt/content": "3.16.2",
-    "@nuxt/devtools": "3.4.4",
+    "@nuxt/devtools": "4.2.0",
     "@nuxt/eslint": "1.17.0",
     "@nuxt/eslint-config": "1.17.0",
     "@nuxt/icon": "2.6.2",
@@ -36,7 +35,6 @@
     "@vueuse/nuxt": "15.0.0",
     "axe-core": "4.14.0",
     "axe-html-reporter": "2.2.11",
-    "better-sqlite3": "13.0.3",
     "cross-env": "10.1.0",
     "env-cmd": "11.0.0",
     "eslint": "10.14.0",
